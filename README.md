@@ -1,21 +1,23 @@
-<a href="https://scarlxrdezzz.ru/"><img src="./scarlxrdezzz.gif" width="100%" alt="scarlxrdezzz — Fullstack-разработчик. Открыть портфолио"></a>
+<p align="center">
+  <img src="./scarlxrdezzz.gif" width="100%" alt="scarlxrdezzz">
+</p>
 
-Привет, я **Андрей**. Разрабатываю сайты, CRM и Telegram-ботов. Связываю их так, чтобы заявка с сайта сразу попадала в CRM, а менеджер получал уведомление в Telegram.
+<p align="center">
+  <strong>Андрей</strong> &nbsp;·&nbsp; Fullstack-разработчик<br>
+  <a href="https://t.me/scarlxrdezzz"><img src="./telegram.png" width="202" alt="Telegram @scarlxrdezzz"></a>
+</p>
 
-**[scarlxrdezzz.ru ↗](https://scarlxrdezzz.ru/)** &nbsp; · &nbsp; [Написать в Telegram](https://t.me/scarlxrdezzz)
+<p align="center">
+  <img src="./languages.png" width="460" alt="Языки"><br>
+  <img src="./typescript.png" width="108" alt="TypeScript"><img src="./javascript.png" width="108" alt="JavaScript"><img src="./python.png" width="108" alt="Python"><img src="./go.png" width="108" alt="Go"><img src="./cplusplus.png" width="108" alt="C++"><img src="./php.png" width="108" alt="PHP">
+</p>
 
-### Проекты на GitHub
+<p align="center">
+  <img src="./frameworks.png" width="460" alt="Фреймворки и платформы"><br>
+  <img src="./react.png" width="108" alt="React"><img src="./nextjs.png" width="108" alt="Next.js"><img src="./angular.png" width="108" alt="Angular"><img src="./nodejs.png" width="108" alt="Node.js"><img src="./fastapi.png" width="108" alt="FastAPI"><img src="./express.png" width="108" alt="Express">
+</p>
 
-**[Scarlex](https://github.com/Ziptor/scarlex-hub)** &nbsp; `PHP` `FastAPI` `Telegram Bot API`  
-Платформа с личным кабинетом, Telegram-ботом и единым API для доступа к ИИ-моделям.
-
-**[Yandex Maps Leads](https://github.com/Ziptor/yandex-maps-leads)** &nbsp; `Python`  
-Собирает организации из Яндекс Карт по городу и категории, убирает дубли и сохраняет контакты в CSV.
-
-**[Сервер лицензий](https://github.com/Ziptor/scarlex-software)** &nbsp; `Express` `SQLite` `C++20`  
-Учебный проект. Сервер проверяет ключ и подписывает сессию с помощью Ed25519. Клиент на C++ проверяет подпись.
-
-### Сайты
-
-[MindPort](https://mind-port.ru/) — персональный ИИ-агент на базе Hermes.  
-[ЛИТ&МАКС](https://lit-max.ru/) — интернет-магазин с подбором материалов для печей и каминов.
+<p align="center">
+  <img src="./tools.png" width="460" alt="Базы данных и инструменты"><br>
+  <img src="./postgresql.png" width="108" alt="PostgreSQL"><img src="./sqlite.png" width="108" alt="SQLite"><img src="./docker.png" width="108" alt="Docker"><img src="./nginx.png" width="108" alt="NGINX"><img src="./linux.png" width="108" alt="Linux"><img src="./git.png" width="108" alt="Git">
+</p>
